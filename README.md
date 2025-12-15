@@ -1,0 +1,2 @@
+# smart-mass-file-renamer
+
